@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Padaria Ema Bakery | SJC — Café Colonial, almoço e pizza na Vila Ema</title>
+  <meta name="description" content="Padaria em casa de tijolos centenária na Vila Ema, São José dos Campos. Do Café Colonial à pizza da noite: pães de fermentação natural, cafés especiais, almoço por quilo, doces artesanais e pizzaria na Caverna." />
+  <meta name="theme-color" content="#1A110B" />
+  <link rel="icon" href="/media/logo-ema.webp" type="image/webp" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Padaria Ema Bakery | Onde as ruas de São José viram sabor" />
+  <meta property="og:description" content="Do Café Colonial à pizza da noite, em uma casa de tijolos centenária na Vila Ema." />
+  <meta property="og:image" content="/media/hero-poster.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/ema-scroll.mp4" as="video" type="video/mp4" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+
+  <script>
+    document.documentElement.classList.add('js');
+    setTimeout(function () { if (!window.gsap) document.documentElement.classList.remove('js'); }, 3500);
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Padaria Ema Bakery",
+    "image": "/media/casa-arcos.webp",
+    "telephone": "+55 12 99618-2075",
+    "servesCuisine": ["Padaria", "Confeitaria", "Pizzaria", "Café Colonial"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Heitor Villa-Lobos, 1105",
+      "addressLocality": "São José dos Campos",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "sameAs": ["https://www.instagram.com/ema.bakery/"]
+  }
+  </script>
+</head>
+
+<body class="font-sans">
+  <a href="#cardapio" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-caramel focus:px-4 focus:py-2 focus:text-espresso">Pular para o cardápio</a>
+
+  <!-- Atmosphere layers -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient-light" id="ambient-light" aria-hidden="true"></div>
+  <div class="fixed inset-x-0 top-0 z-[80] h-[2px] origin-left scale-x-0 bg-gradient-to-r from-caramel/40 via-caramel to-honey" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="fixed inset-x-0 top-0 z-[70] px-3 pt-3 sm:px-5 sm:pt-4" id="navbar">
+    <nav class="relative mx-auto flex max-w-[1400px] items-center justify-between gap-3" aria-label="Principal">
+      <a href="#inicio" class="nav-pill group flex items-center gap-2.5 rounded-full py-1.5 pl-1.5 pr-4" aria-label="Padaria Ema Bakery, voltar ao início">
+        <img src="/media/logo-ema.webp" alt="" width="36" height="36" class="h-9 w-9 rounded-full ring-1 ring-caramel/40 transition-transform duration-700 group-hover:rotate-[18deg]" />
+        <span class="leading-none">
+          <span class="font-serif text-[1.08rem] font-semibold tracking-wide text-cream">Padaria Ema Bakery</span>
+          <span class="ml-1 text-[0.68rem] font-semibold tracking-[0.22em] text-caramel">| SJC</span>
+        </span>
+      </a>
+
+      <div class="nav-pill hidden items-center rounded-full p-1 lg:absolute lg:left-1/2 lg:top-1/2 lg:flex lg:-translate-x-1/2 lg:-translate-y-1/2" id="nav-links">
+        <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+        <a href="#inicio" data-nav="inicio" class="nav-link rounded-full px-5 py-2 text-[0.84rem] font-medium text-cream/80 hover:text-cream">Início</a>
+        <a href="#cardapio" data-nav="cardapio" class="nav-link rounded-full px-5 py-2 text-[0.84rem] font-medium text-cream/80 hover:text-cream">Cardápio</a>
+        <a href="#casa" data-nav="casa" class="nav-link rounded-full px-5 py-2 text-[0.84rem] font-medium text-cream/80 hover:text-cream">Nossa Casa</a>
+        <a href="#avaliacoes" data-nav="avaliacoes" class="nav-link rounded-full px-5 py-2 text-[0.84rem] font-medium text-cream/80 hover:text-cream">Avaliações</a>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <a href="https://wa.me/5512996182075?text=Ol%C3%A1%2C%20Ema%20Bakery!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener" class="btn btn-sage !px-4 !py-2.5 sm:!px-5">
+          <span class="btn-shine" aria-hidden="true"></span>
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.38 9.38 0 0 1-1.44-5c0-5.2 4.23-9.43 9.44-9.43a9.4 9.4 0 0 1 9.43 9.44c0 5.2-4.24 9.42-9.44 9.42m8.03-17.45A11.27 11.27 0 0 0 12.05.72C5.79.72.7 5.8.7 12.06c0 2 .52 3.95 1.52 5.67L.6 23.62l6.03-1.58a11.3 11.3 0 0 0 5.42 1.38h.01c6.25 0 11.34-5.09 11.34-11.35 0-3.03-1.18-5.88-3.32-8.02"/></svg>
+          <span class="hidden sm:inline">Fazer pedido</span>
+          <span class="sm:hidden">Pedir</span>
+        </a>
+        <button type="button" class="nav-pill grid h-11 w-11 place-items-center rounded-full lg:hidden" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+          <span class="relative block h-3 w-5">
+            <span class="menu-bar absolute left-0 top-0 h-[1.5px] w-5 bg-cream transition-transform duration-500"></span>
+            <span class="menu-bar absolute bottom-0 left-0 h-[1.5px] w-5 bg-cream transition-transform duration-500"></span>
+          </span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="pointer-events-none fixed inset-0 z-[65] flex flex-col justify-end bg-espresso/95 px-6 pb-12 opacity-0 backdrop-blur-xl lg:hidden" aria-hidden="true">
+    <p class="mb-6 text-xs font-semibold uppercase tracking-[0.3em] text-caramel">Vila Ema · São José dos Campos</p>
+    <ul class="space-y-1">
+      <li><a href="#inicio" class="mobile-link block py-2 font-serif text-5xl text-cream">Início</a></li>
+      <li><a href="#cardapio" class="mobile-link block py-2 font-serif text-5xl text-cream">Cardápio</a></li>
+      <li><a href="#casa" class="mobile-link block py-2 font-serif text-5xl text-cream">Nossa Casa</a></li>
+      <li><a href="#avaliacoes" class="mobile-link block py-2 font-serif text-5xl text-cream">Avaliações</a></li>
+    </ul>
+    <p class="mt-10 text-sm text-cream/60">Rua Heitor Villa-Lobos, 1105 — Vila Ema<br />+55 12 99618-2075</p>
+  </div>
+
+  <main>
+    <!-- ============ HERO + SCROLLYTELLING (350vh) ============ -->
+    <section id="inicio" class="relative h-[350vh]" aria-label="Início">
+      <video id="hero-scroll-video" src="ema-scroll.mp4" muted playsinline preload="auto" poster="/media/hero-poster.webp" class="sticky top-0 h-screen w-full object-cover object-[42%_50%] will-change-transform" aria-hidden="true"></video>
+
+      <div class="pointer-events-none absolute inset-0">
+        <div class="sticky top-0 h-screen w-full overflow-hidden" id="hero-stage">
+          <!-- light & shade -->
+          <div class="hero-light absolute h-[90vmax] w-[90vmax] rounded-full" id="hero-light" style="left:20%;top:-30%" aria-hidden="true"></div>
+          <div class="absolute inset-0 bg-espresso" id="hero-dim" style="opacity:.12" aria-hidden="true"></div>
+          <div class="hero-shade-left absolute inset-y-0 left-0 w-full md:w-[78%]" id="hero-shade-left" aria-hidden="true"></div>
+          <div class="hero-shade-top absolute inset-0" aria-hidden="true"></div>
+          <div class="hero-shade-bottom absolute inset-0" aria-hidden="true"></div>
+
+          <!-- Fold 1 -->
+          <div class="fold-1 pointer-events-auto absolute inset-0 flex items-end pb-[15vh] md:items-center md:pb-0" id="fold-1">
+            <div class="mx-auto w-full max-w-[1400px] px-6 sm:px-10">
+              <div class="max-w-[640px]">
+                <p class="hero-eyebrow mb-6 flex items-center gap-3 text-[0.7rem] font-semibold uppercase tracking-[0.32em] text-caramel">
+                  <span class="h-px w-10 bg-caramel/70"></span> Padaria · Confeitaria · Pizzaria
+                </p>
+                <h1 class="hero-title font-serif text-[clamp(2.9rem,7.4vw,6.6rem)] font-medium leading-[0.92] tracking-[-0.015em] text-cream" data-split>
+                  Onde as ruas de São José <em class="font-normal italic text-caramel">viram sabor</em>
+                </h1>
+                <p class="hero-sub mt-6 max-w-[30rem] text-[clamp(1rem,1.3vw,1.15rem)] leading-relaxed text-cream/75">
+                  Do Café Colonial à pizza da noite, em uma casa de tijolos centenária na Vila Ema.
+                </p>
+                <div class="hero-ctas mt-9 flex flex-wrap gap-3">
+                  <a href="#cardapio" class="btn btn-ghost">
+                    <span class="btn-shine" aria-hidden="true"></span>
+                    Ver Cardápio
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+                  </a>
+                  <a href="https://wa.me/5512996182075" target="_blank" rel="noopener" class="btn btn-sage">
+                    <span class="btn-shine" aria-hidden="true"></span>
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.38 9.38 0 0 1-1.44-5c0-5.2 4.23-9.43 9.44-9.43a9.4 9.4 0 0 1 9.43 9.44c0 5.2-4.24 9.42-9.44 9.42m8.03-17.45A11.27 11.27 0 0 0 12.05.72C5.79.72.7 5.8.7 12.06c0 2 .52 3.95 1.52 5.67L.6 23.62l6.03-1.58a11.3 11.3 0 0 0 5.42 1.38h.01c6.25 0 11.34-5.09 11.34-11.35 0-3.03-1.18-5.88-3.32-8.02"/></svg>
+                    Pedir no WhatsApp
+                  </a>
+                </div>
+                <dl class="hero-stats mt-12 hidden gap-10 border-t border-cream/10 pt-6 sm:flex">
+                  <div><dt class="text-[0.68rem] uppercase tracking-[0.2em] text-cream/50">No Instagram</dt><dd class="mt-1 font-serif text-2xl text-cream">42,7 mil <span class="text-base text-cream/60">vizinhos</span></dd></div>
+                  <div><dt class="text-[0.68rem] uppercase tracking-[0.2em] text-cream/50">Café Colonial</dt><dd class="mt-1 font-serif text-2xl text-cream">+80 <span class="text-base text-cream/60">variedades</span></dd></div>
+                  <div><dt class="text-[0.68rem] uppercase tracking-[0.2em] text-cream/50">Comodidade</dt><dd class="mt-1 font-serif text-2xl text-cream">Estacionamento</dd></div>
+                </dl>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fold 2 — carros-chefes -->
+          <div class="fold-2 absolute inset-0" id="fold-2" aria-label="Carros-chefes da casa">
+            <p class="fold2-label absolute left-1/2 top-[13vh] -translate-x-1/2 whitespace-nowrap text-center text-[0.7rem] font-semibold uppercase tracking-[0.34em] text-caramel opacity-0">Os carros-chefes da casa</p>
+            <div class="absolute inset-x-4 bottom-[8vh] grid grid-cols-2 gap-3 md:contents">
+              <div class="float-block md:absolute md:left-[6%] md:top-[22%] md:w-[clamp(220px,21vw,300px)]">
+                <div class="float-inner glass pointer-events-auto flex items-center gap-3 rounded-2xl p-2.5 md:gap-4 md:rounded-[22px] md:p-3">
+                  <img src="/media/cafe-colonial-mesa.webp" alt="Mesa do Café Colonial com pães, bolos e frios" class="h-14 w-12 shrink-0 rounded-xl object-cover md:h-20 md:w-16" loading="lazy" />
+                  <div class="min-w-0">
+                    <span class="text-[0.62rem] font-semibold tracking-[0.2em] text-caramel">01</span>
+                    <h3 class="font-serif text-lg leading-tight text-cream md:text-2xl">Café Colonial</h3>
+                    <p class="mt-0.5 hidden text-xs leading-snug text-cream/60 md:block">Sábados, domingos e feriados</p>
+                  </div>
+                </div>
+              </div>
+              <div class="float-block md:absolute md:bottom-[16%] md:left-[13%] md:w-[clamp(220px,21vw,300px)]">
+                <div class="float-inner glass pointer-events-auto flex items-center gap-3 rounded-2xl p-2.5 md:gap-4 md:rounded-[22px] md:p-3">
+                  <img src="/media/pao-de-queijo.webp" alt="Pães de queijo dourados empilhados no balcão" class="h-14 w-12 shrink-0 rounded-xl object-cover md:h-20 md:w-16" loading="lazy" />
+                  <div class="min-w-0">
+                    <span class="text-[0.62rem] font-semibold tracking-[0.2em] text-caramel">02</span>
+                    <h3 class="font-serif text-lg leading-tight text-cream md:text-2xl">Pão de Queijo Artesanal</h3>
+                    <p class="mt-0.5 hidden text-xs leading-snug text-cream/60 md:block">Casquinha de queijo gratinada</p>
+                  </div>
+                </div>
+              </div>
+              <div class="float-block md:absolute md:right-[5%] md:top-[19%] md:w-[clamp(220px,21vw,300px)]">
+                <div class="float-inner glass pointer-events-auto flex items-center gap-3 rounded-2xl p-2.5 md:gap-4 md:rounded-[22px] md:p-3">
+                  <img src="/media/manha-chocolate-croissant.webp" alt="Croissants folhados ao lado de uma xícara de chocolate" class="h-14 w-12 shrink-0 rounded-xl object-cover md:h-20 md:w-16" loading="lazy" />
+                  <div class="min-w-0">
+                    <span class="text-[0.62rem] font-semibold tracking-[0.2em] text-caramel">03</span>
+                    <h3 class="font-serif text-lg leading-tight text-cream md:text-2xl">Croissants Folhados</h3>
+                    <p class="mt-0.5 hidden text-xs leading-snug text-cream/60 md:block">Camadas que estalam na mordida</p>
+                  </div>
+                </div>
+              </div>
+              <div class="float-block md:absolute md:bottom-[13%] md:right-[9%] md:w-[clamp(220px,21vw,300px)]">
+                <div class="float-inner glass pointer-events-auto flex items-center gap-3 rounded-2xl p-2.5 md:gap-4 md:rounded-[22px] md:p-3">
+                  <img src="/media/pizza.webp" alt="Pizza artesanal com azeitonas pretas" class="h-14 w-12 shrink-0 rounded-xl object-cover md:h-20 md:w-16" loading="lazy" />
+                  <div class="min-w-0">
+                    <span class="text-[0.62rem] font-semibold tracking-[0.2em] text-caramel">04</span>
+                    <h3 class="font-serif text-lg leading-tight text-cream md:text-2xl">Pizzas à Noite</h3>
+                    <p class="mt-0.5 hidden text-xs leading-snug text-cream/60 md:block">Das 17h às 22h, na Caverna</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fold 3 — diferenciais -->
+          <div class="fold-3 absolute inset-0 flex items-center" id="fold-3" aria-label="Diferenciais da casa">
+            <div class="mx-auto w-full max-w-[1400px] px-6 sm:px-10">
+              <div class="max-w-[560px]">
+                <p data-fold3-head class="mb-4 flex items-center gap-3 text-[0.7rem] font-semibold uppercase tracking-[0.32em] text-caramel"><span class="h-px w-10 bg-caramel/70"></span> Por que a Vila Ema vem pra cá</p>
+                <h2 data-fold3-head class="font-serif text-[clamp(2.2rem,4.6vw,4rem)] font-medium leading-[0.98] text-cream">Uma casa que recebe como a <em class="italic text-caramel">casa da avó</em>.</h2>
+                <ul class="mt-8 divide-y divide-cream/10 border-y border-cream/10 md:mt-10">
+                  <li data-fold3-item class="flex gap-5 py-4 md:py-5">
+                    <svg class="mt-1 h-6 w-6 shrink-0 text-caramel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/></svg>
+                    <div><h3 class="font-serif text-xl text-cream md:text-2xl">Tradição na Vila Ema</h3><p class="mt-1 text-sm leading-relaxed text-cream/60">Um dos bairros mais tradicionais de São José, com histórias de clientes que viraram família.</p></div>
+                  </li>
+                  <li data-fold3-item class="flex gap-5 py-4 md:py-5">
+                    <svg class="mt-1 h-6 w-6 shrink-0 text-caramel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 21c0-6 0-9 0-12M12 9c0-3 2-5 5-6 0 3-2 5-5 6ZM12 13c0-3-2-5-5-6 0 3 2 5 5 6ZM12 17c0-3 2-5 5-6 0 3-2 5-5 6Z"/></svg>
+                    <div><h3 class="font-serif text-xl text-cream md:text-2xl">Ingredientes Selecionados</h3><p class="mt-1 text-sm leading-relaxed text-cream/60">Pães de fermentação natural, cafés especiais e pão sempre fresco em cada sanduíche.</p></div>
+                  </li>
+                  <li data-fold3-item class="flex gap-5 py-4 md:py-5">
+                    <svg class="mt-1 h-6 w-6 shrink-0 text-caramel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 21V11a9 9 0 0 1 18 0v10M7 21v-9a5 5 0 0 1 10 0v9M3 15h4M17 15h4M3 18h4M17 18h4"/></svg>
+                    <div><h3 class="font-serif text-xl text-cream md:text-2xl">Ambiente Centenário em Tijolos</h3><p class="mt-1 text-sm leading-relaxed text-cream/60">Paredes centenárias de tijolos aparentes e a Caverna em arcos para jantar.</p></div>
+                  </li>
+                  <li data-fold3-item class="flex gap-5 py-4 md:py-5">
+                    <svg class="mt-1 h-6 w-6 shrink-0 text-caramel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>
+                    <div><h3 class="font-serif text-xl text-cream md:text-2xl">Atendimento Acolhedor</h3><p class="mt-1 text-sm leading-relaxed text-cream/60">Mesas que convidam para uma boa conversa — e até os amigos de quatro patas são bem-vindos.</p></div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chapter indicator -->
+          <ol class="absolute right-6 top-1/2 hidden -translate-y-1/2 flex-col gap-5 xl:flex" aria-hidden="true" id="chapters">
+            <li class="chapter-dot flex items-center justify-end gap-3" data-chapter="0"><span class="chapter-dot-label text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-cream/40">Sabor</span><span class="chapter-dot-mark h-2 w-2 rounded-full bg-cream/30 transition"></span></li>
+            <li class="chapter-dot flex items-center justify-end gap-3" data-chapter="1"><span class="chapter-dot-label text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-cream/40">Carros-chefes</span><span class="chapter-dot-mark h-2 w-2 rounded-full bg-cream/30 transition"></span></li>
+            <li class="chapter-dot flex items-center justify-end gap-3" data-chapter="2"><span class="chapter-dot-label text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-cream/40">A casa</span><span class="chapter-dot-mark h-2 w-2 rounded-full bg-cream/30 transition"></span></li>
+          </ol>
+
+          <!-- Scroll cue -->
+          <div class="scroll-cue absolute bottom-7 left-1/2 flex -translate-x-1/2 flex-col items-center gap-3 text-[0.62rem] font-semibold uppercase tracking-[0.3em] text-cream/55" aria-hidden="true">
+            Role para provar
+            <span class="relative block h-10 w-px overflow-hidden bg-cream/15"><span class="scroll-cue-bar absolute inset-x-0 top-0 h-1/2 bg-caramel"></span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="relative z-10 -mt-px overflow-hidden border-y border-caramel/15 bg-espresso py-5" aria-hidden="true">
+      <div class="marquee-track" id="marquee">
+        <div class="marquee-group flex shrink-0 items-center gap-10 pr-10 font-serif text-[clamp(1.4rem,2.6vw,2.2rem)] italic text-cream/80">
+          <span>Pães de fermentação natural</span><svg class="h-4 w-4 text-caramel" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+          <span>Cafés especiais</span><svg class="h-4 w-4 text-caramel" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+          <span>Hambúrgueres autorais</span><svg class="h-4 w-4 text-caramel" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+          <span>Doces e bolos artesanais</span><svg class="h-4 w-4 text-caramel" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+          <span>Pizza de longa fermentação</span><svg class="h-4 w-4 text-caramel" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+          <span>Almoço por quilo</span><svg class="h-4 w-4 text-caramel" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ CARDÁPIO ============ -->
+    <section id="cardapio" class="relative z-10 overflow-hidden bg-espresso pb-32 pt-28 md:pb-44 md:pt-36" aria-labelledby="cardapio-title">
+      <div class="pointer-events-none absolute left-1/2 top-0 h-[70vh] w-[110vw] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(212,163,115,.16),transparent)] blur-2xl" id="menu-light" aria-hidden="true"></div>
+
+      <div class="relative mx-auto max-w-[1400px] px-6 sm:px-10">
+        <div class="grid items-end gap-10 lg:grid-cols-[1.25fr_1fr]">
+          <div>
+            <p data-reveal class="mb-5 flex items-center gap-3 text-[0.7rem] font-semibold uppercase tracking-[0.32em] text-caramel"><span class="h-px w-10 bg-caramel/70"></span> Destaques do cardápio</p>
+            <h2 id="cardapio-title" class="font-serif text-[clamp(2.6rem,6vw,5.4rem)] font-medium leading-[0.95] text-cream" data-split>Do forno, da chapa <em class="italic text-caramel">e da vitrine.</em></h2>
+          </div>
+          <div class="lg:pb-3">
+            <p data-reveal class="max-w-md text-base leading-relaxed text-cream/65">Fotos e vídeos de verdade, direto dos destaques do <a href="https://www.instagram.com/ema.bakery/" target="_blank" rel="noopener" class="text-caramel underline decoration-caramel/40 underline-offset-4 hover:decoration-caramel">@ema.bakery</a>. Cada card respira no mesmo ritmo do forno.</p>
+            <ul data-reveal class="mt-6 flex flex-wrap gap-2 text-xs font-medium text-cream/80">
+              <li class="rounded-full border border-cream/15 px-3.5 py-1.5">Almoço · todos os dias, 11h30–14h30</li>
+              <li class="rounded-full border border-cream/15 px-3.5 py-1.5">Pizzaria · 17h–22h</li>
+              <li class="rounded-full border border-cream/15 px-3.5 py-1.5">Café Colonial · sáb, dom e feriados</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-16 grid gap-6 sm:grid-cols-2 md:mt-24 lg:grid-cols-3 lg:gap-8 lg:[&>*:nth-child(3n+2)]:translate-y-20" id="menu-grid">
+          <!-- 1 -->
+          <article class="menu-card" data-card>
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-frame aspect-[4/5]">
+              <div class="card-media-scroll"><div class="card-media-hover"><div class="card-media-kb">
+                <img src="/media/chocolate-quente.webp" alt="Chocolate quente sendo servido na xícara da Ema Bakery" loading="lazy" width="800" height="1000" />
+              </div></div></div>
+              <div class="card-shade"></div><div class="card-warmth"></div><div class="card-shine"></div><div class="card-ring"></div>
+              <div class="absolute inset-x-0 bottom-0 z-10 p-6 md:p-7">
+                <span class="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-caramel">Bebidas</span>
+                <h3 class="mt-2 font-serif text-[2rem] leading-[1] text-cream">Chocolate Quente Cremoso</h3>
+                <p class="mt-3 text-sm leading-relaxed text-cream/70">Encorpado, servido na xícara da casa — o par ideal para um croissant saindo do forno.</p>
+                <a href="https://wa.me/5512996182075?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Chocolate%20Quente%20Cremoso" target="_blank" rel="noopener" class="card-cta mt-5 inline-flex items-center gap-2 text-sm font-semibold text-cream hover:text-caramel">Pedir pelo WhatsApp <svg class="h-4 w-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <!-- 2 -->
+          <article class="menu-card" data-card>
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-frame aspect-[4/5]">
+              <div class="card-media-scroll"><div class="card-media-hover"><div class="card-media-kb">
+                <video data-loop data-src="/media/loop-cafe-colonial.mp4" poster="/media/loop-cafe-colonial-poster.webp" muted loop playsinline preload="none" aria-label="Vídeo da mesa do Café Colonial com salgados e enroladinhos"></video>
+              </div></div></div>
+              <div class="card-shade"></div><div class="card-warmth"></div><div class="card-shine"></div><div class="card-ring"></div>
+              <span class="absolute right-5 top-5 z-10 inline-flex items-center gap-2 rounded-full bg-espresso/60 px-3 py-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-cream/85 backdrop-blur"><span class="live-dot"></span>Dos destaques</span>
+              <div class="absolute inset-x-0 bottom-0 z-10 p-6 md:p-7">
+                <span class="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-caramel">Sábados · Domingos · Feriados</span>
+                <h3 class="mt-2 font-serif text-[2rem] leading-[1] text-cream">Café Colonial</h3>
+                <p class="mt-3 text-sm leading-relaxed text-cream/70">Mais de 80 variedades à mesa: frutas, frios, pães, tortas, quiches, panquecas, waffles e rabanadas. Servido por quilo.</p>
+                <a href="https://wa.me/5512996182075?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20o%20Caf%C3%A9%20Colonial" target="_blank" rel="noopener" class="card-cta mt-5 inline-flex items-center gap-2 text-sm font-semibold text-cream hover:text-caramel">Reservar pelo WhatsApp <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <!-- 3 -->
+          <article class="menu-card" data-card>
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-frame aspect-[4/5]">
+              <div class="card-media-scroll"><div class="card-media-hover"><div class="card-media-kb">
+                <img src="/media/pao-de-queijo.webp" alt="Montanha de pães de queijo gratinados no balcão" loading="lazy" width="800" height="1000" />
+              </div></div></div>
+              <div class="card-shade"></div><div class="card-warmth"></div><div class="card-shine"></div><div class="card-ring"></div>
+              <div class="absolute inset-x-0 bottom-0 z-10 p-6 md:p-7">
+                <span class="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-caramel">Saindo do forno</span>
+                <h3 class="mt-2 font-serif text-[2rem] leading-[1] text-cream">Pão de Queijo da Casa</h3>
+                <p class="mt-3 text-sm leading-relaxed text-cream/70">Casquinha de queijo gratinada, miolo macio e a cesta sempre cheia no balcão.</p>
+                <a href="https://wa.me/5512996182075?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20P%C3%A3o%20de%20Queijo%20da%20Casa" target="_blank" rel="noopener" class="card-cta mt-5 inline-flex items-center gap-2 text-sm font-semibold text-cream hover:text-caramel">Pedir pelo WhatsApp <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <!-- 4 -->
+          <article class="menu-card" data-card>
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-frame aspect-[4/5]">
+              <div class="card-media-scroll"><div class="card-media-hover"><div class="card-media-kb">
+                <video data-loop data-src="/media/loop-pizza.mp4" poster="/media/loop-pizza-poster.webp" muted loop playsinline preload="none" aria-label="Vídeo de uma pizza artesanal sendo levada à mesa"></video>
+              </div></div></div>
+              <div class="card-shade"></div><div class="card-warmth"></div><div class="card-shine"></div><div class="card-ring"></div>
+              <span class="absolute right-5 top-5 z-10 inline-flex items-center gap-2 rounded-full bg-espresso/60 px-3 py-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-cream/85 backdrop-blur"><span class="live-dot"></span>Dos destaques</span>
+              <div class="absolute inset-x-0 bottom-0 z-10 p-6 md:p-7">
+                <span class="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-caramel">Das 17h às 22h</span>
+                <h3 class="mt-2 font-serif text-[2rem] leading-[1] text-cream">Pizza Artesanal</h3>
+                <p class="mt-3 text-sm leading-relaxed text-cream/70">Massa artesanal de longa fermentação, no salão ou na Caverna de tijolos, com seleção de vinhos.</p>
+                <a href="https://wa.me/5512996182075?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20pedir%20uma%20Pizza%20Artesanal" target="_blank" rel="noopener" class="card-cta mt-5 inline-flex items-center gap-2 text-sm font-semibold text-cream hover:text-caramel">Pedir pelo WhatsApp <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <!-- 5 -->
+          <article class="menu-card" data-card>
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-frame aspect-[4/5]">
+              <div class="card-media-scroll"><div class="card-media-hover"><div class="card-media-kb">
+                <video data-loop data-src="/media/loop-almoco.mp4" poster="/media/loop-almoco-poster.webp" muted loop playsinline preload="none" aria-label="Vídeo do buffet de almoço com croquetes e chips de batata"></video>
+              </div></div></div>
+              <div class="card-shade"></div><div class="card-warmth"></div><div class="card-shine"></div><div class="card-ring"></div>
+              <span class="absolute right-5 top-5 z-10 inline-flex items-center gap-2 rounded-full bg-espresso/60 px-3 py-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-cream/85 backdrop-blur"><span class="live-dot"></span>Dos destaques</span>
+              <div class="absolute inset-x-0 bottom-0 z-10 p-6 md:p-7">
+                <span class="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-caramel">Todos os dias · 11h30–14h30</span>
+                <h3 class="mt-2 font-serif text-[2rem] leading-[1] text-cream">Almoço</h3>
+                <p class="mt-3 text-sm leading-relaxed text-cream/70">Buffet por quilo com pratos quentes, saladas fresquinhas e aquele sabor de comida caseira.</p>
+                <a href="https://wa.me/5512996182075?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20o%20Almo%C3%A7o" target="_blank" rel="noopener" class="card-cta mt-5 inline-flex items-center gap-2 text-sm font-semibold text-cream hover:text-caramel">Falar pelo WhatsApp <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <!-- 6 -->
+          <article class="menu-card" data-card>
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-frame aspect-[4/5]">
+              <div class="card-media-scroll"><div class="card-media-hover"><div class="card-media-kb">
+                <img src="/media/lanches.webp" alt="Sanduíche de pão crocante com presunto, queijo derretido e tomate" loading="lazy" width="563" height="1000" />
+              </div></div></div>
+              <div class="card-shade"></div><div class="card-warmth"></div><div class="card-shine"></div><div class="card-ring"></div>
+              <div class="absolute inset-x-0 bottom-0 z-10 p-6 md:p-7">
+                <span class="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-caramel">A qualquer hora</span>
+                <h3 class="mt-2 font-serif text-[2rem] leading-[1] text-cream">Lanches</h3>
+                <p class="mt-3 text-sm leading-relaxed text-cream/70">Hambúrgueres autorais com nomes de avenidas e bairros de São José, e sanduíches no pão sempre fresco.</p>
+                <a href="https://wa.me/5512996182075?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20lanche" target="_blank" rel="noopener" class="card-cta mt-5 inline-flex items-center gap-2 text-sm font-semibold text-cream hover:text-caramel">Pedir pelo WhatsApp <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Doces e bolos — film strip from the highlights -->
+        <div class="mt-36 flex flex-col justify-between gap-6 md:mt-52 md:flex-row md:items-end" id="vitrine">
+          <div>
+            <p data-reveal class="mb-4 flex items-center gap-3 text-[0.7rem] font-semibold uppercase tracking-[0.32em] text-caramel"><span class="h-px w-10 bg-caramel/70"></span> Doces e bolos · dos destaques</p>
+            <h3 data-reveal class="font-serif text-[clamp(2.1rem,4.2vw,3.6rem)] font-medium leading-[1] text-cream">A vitrine que ninguém <em class="italic text-caramel">passa reto.</em></h3>
+          </div>
+          <a data-reveal href="https://wa.me/5512996182075?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20encomendar%20um%20bolo%20ou%20doces." target="_blank" rel="noopener" class="btn btn-ghost self-start md:self-auto">
+            <span class="btn-shine" aria-hidden="true"></span>
+            Encomendar doces e bolos
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="relative mt-12 md:mt-16" aria-label="Fotos da vitrine de doces e bolos">
+        <ul class="flex w-max gap-4 pl-6 pr-[10vw] sm:gap-6 sm:pl-10 md:pl-[6vw]" id="vitrine-strip">
+          <li class="vitrine-item"><figure><div class="vitrine-media"><img src="/media/tarde-macarons.webp" alt="Macarons coloridos enfileirados na vitrine" loading="lazy" width="563" height="1000" /></div><figcaption>Macarons</figcaption></figure></li>
+          <li class="vitrine-item"><figure><div class="vitrine-media"><img src="/media/cafe-colonial.webp" alt="Bolos de cenoura, laranja e chocolate fatiados na mesa do Café Colonial" loading="lazy" width="563" height="1000" /></div><figcaption>Bolos caseiros</figcaption></figure></li>
+          <li class="vitrine-item"><figure><div class="vitrine-media"><img src="/media/tarde-mousse.webp" alt="Mousse de morango com cobertura espelhada e decoração de chocolate" loading="lazy" width="563" height="1000" /></div><figcaption>Mousses</figcaption></figure></li>
+          <li class="vitrine-item"><figure><div class="vitrine-media"><img src="/media/tarde-pasteis-de-belem.webp" alt="Pastéis de Belém dourados" loading="lazy" /></div><figcaption>Pastéis de Belém</figcaption></figure></li>
+          <li class="vitrine-item"><figure><div class="vitrine-media"><img src="/media/cafe-colonial-rosca.webp" alt="Rosca salgada gratinada com ervas, saída do forno" loading="lazy" width="563" height="1000" /></div><figcaption>Rosca da casa</figcaption></figure></li>
+          <li class="vitrine-item"><figure><div class="vitrine-media"><img src="/media/manha-chocolate-croissant.webp" alt="Croissants folhados ao lado de uma xícara de chocolate" loading="lazy" /></div><figcaption>Croissants</figcaption></figure></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ UM DIA NA EMA (horizontal) ============ -->
+    <section id="dia" class="relative z-10 overflow-hidden bg-mocha" aria-labelledby="dia-title">
+      <div class="day-pin relative h-[100svh] overflow-hidden">
+        <div class="day-sun pointer-events-none absolute h-[80vmax] w-[80vmax] rounded-full" id="day-sun" style="left:-30vmax;top:10vh" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 bg-espresso opacity-0" id="day-night" aria-hidden="true"></div>
+
+        <div class="day-track relative flex h-full items-center gap-[5vw] pl-6 pr-[12vw] sm:pl-10 md:pl-[6vw]" id="day-track">
+          <div class="w-[84vw] shrink-0 sm:w-[60vw] md:w-[34vw]">
+            <p class="mb-5 flex items-center gap-3 text-[0.7rem] font-semibold uppercase tracking-[0.32em] text-caramel"><span class="h-px w-10 bg-caramel/70"></span> Da manhã à noite</p>
+            <h2 id="dia-title" class="font-serif text-[clamp(2.6rem,5.6vw,5rem)] font-medium leading-[0.95] text-cream">Um dia inteiro <em class="italic text-caramel">na Ema.</em></h2>
+            <p class="mt-6 max-w-sm text-base leading-relaxed text-cream/65">A luz muda, o cardápio acompanha. Role e atravesse um dia na casa — do primeiro café à última fatia de pizza.</p>
+            <div class="mt-8 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-cream/45">
+              Role
+              <svg class="h-4 w-10" viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M0 8h38M31 1l7 7-7 7"/></svg>
+            </div>
+          </div>
+
+          <!-- Manhã -->
+          <article class="day-panel relative grid h-[78svh] w-[86vw] shrink-0 grid-rows-[1fr_auto] gap-6 md:w-[66vw] md:grid-cols-[1.05fr_.95fr] md:grid-rows-1 md:gap-10 lg:w-[58vw]">
+            <div class="panel-media relative overflow-hidden rounded-[28px]">
+              <img class="panel-parallax absolute inset-0 h-full w-[116%] max-w-none object-cover" src="/media/manha-latte.webp" alt="Cappuccino com arte latte e pães de queijo" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-espresso/50 to-transparent"></div>
+            </div>
+            <div class="flex flex-col justify-end md:justify-center">
+              <span class="font-serif text-[clamp(3.4rem,7vw,6.5rem)] italic leading-none text-caramel/90">Manhã</span>
+              <h3 class="mt-3 font-serif text-[clamp(1.6rem,2.4vw,2.3rem)] leading-tight text-cream">Café passado, pão saindo do forno.</h3>
+              <p class="mt-3 hidden max-w-sm text-sm leading-relaxed text-cream/65 sm:block">Pães de fermentação natural, cafés especiais, chocolate quente e o croissant folhado que abre o dia.</p>
+              <img src="/media/manha-paes.webp" alt="Pães franceses dourados na cesta" loading="lazy" class="panel-inset mt-6 hidden h-40 w-32 rounded-2xl object-cover shadow-2xl ring-1 ring-caramel/20 md:block" />
+            </div>
+          </article>
+
+          <!-- Almoço -->
+          <article class="day-panel relative grid h-[78svh] w-[86vw] shrink-0 grid-rows-[1fr_auto] gap-6 md:w-[66vw] md:grid-cols-[1.05fr_.95fr] md:grid-rows-1 md:gap-10 lg:w-[58vw]">
+            <div class="panel-media relative overflow-hidden rounded-[28px]">
+              <img class="panel-parallax absolute inset-0 h-full w-[116%] max-w-none object-cover" src="/media/almoco-buffet.webp" alt="Buffet de almoço com saladas, legumes e pratos quentes" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-espresso/50 to-transparent"></div>
+            </div>
+            <div class="flex flex-col justify-end md:justify-center">
+              <span class="font-serif text-[clamp(3.4rem,7vw,6.5rem)] italic leading-none text-caramel/90">11h30</span>
+              <h3 class="mt-3 font-serif text-[clamp(1.6rem,2.4vw,2.3rem)] leading-tight text-cream">Almoço por quilo, todos os dias.</h3>
+              <p class="mt-3 hidden max-w-sm text-sm leading-relaxed text-cream/65 sm:block">Das 11h30 às 14h30: pratos quentes, saladas fresquinhas e acompanhamentos para montar o prato do seu jeito. Com estacionamento próprio.</p>
+              <img src="/media/almoco-saladas.webp" alt="Saladas coloridas no buffet" loading="lazy" class="panel-inset mt-6 hidden h-40 w-32 rounded-2xl object-cover shadow-2xl ring-1 ring-caramel/20 md:block" />
+            </div>
+          </article>
+
+          <!-- Tarde -->
+          <article class="day-panel relative grid h-[78svh] w-[86vw] shrink-0 grid-rows-[1fr_auto] gap-6 md:w-[66vw] md:grid-cols-[1.05fr_.95fr] md:grid-rows-1 md:gap-10 lg:w-[58vw]">
+            <div class="panel-media relative overflow-hidden rounded-[28px]">
+              <video class="panel-parallax absolute inset-0 h-full w-[116%] max-w-none object-cover" data-loop data-src="/media/loop-doces-vitrine.mp4" poster="/media/loop-doces-vitrine-poster.webp" muted loop playsinline preload="none" aria-label="Vídeo da vitrine de doces e bolos"></video>
+              <div class="absolute inset-0 bg-gradient-to-t from-espresso/50 to-transparent"></div>
+            </div>
+            <div class="flex flex-col justify-end md:justify-center">
+              <span class="font-serif text-[clamp(3.4rem,7vw,6.5rem)] italic leading-none text-caramel/90">Tarde</span>
+              <h3 class="mt-3 font-serif text-[clamp(1.6rem,2.4vw,2.3rem)] leading-tight text-cream">A vitrine de doces e bolos.</h3>
+              <p class="mt-3 hidden max-w-sm text-sm leading-relaxed text-cream/65 sm:block">Pastéis de Belém, bolo regina com fios de caramelo, mousses, macarons, cocadas e o bolinho de vó.</p>
+              <img src="/media/tarde-pasteis-de-belem.webp" alt="Pastéis de Belém dourados" loading="lazy" class="panel-inset mt-6 hidden h-40 w-32 rounded-2xl object-cover shadow-2xl ring-1 ring-caramel/20 md:block" />
+            </div>
+          </article>
+
+          <!-- Noite -->
+          <article class="day-panel relative grid h-[78svh] w-[86vw] shrink-0 grid-rows-[1fr_auto] gap-6 md:w-[66vw] md:grid-cols-[1.05fr_.95fr] md:grid-rows-1 md:gap-10 lg:w-[58vw]">
+            <div class="panel-media relative overflow-hidden rounded-[28px]">
+              <video class="panel-parallax absolute inset-0 h-full w-[116%] max-w-none object-cover" data-loop data-src="/media/loop-caverna.mp4" poster="/media/loop-caverna-poster.webp" muted loop playsinline preload="none" aria-label="Vídeo de clientes jantando na Caverna de tijolos"></video>
+              <div class="absolute inset-0 bg-gradient-to-t from-espresso/50 to-transparent"></div>
+            </div>
+            <div class="flex flex-col justify-end md:justify-center">
+              <span class="font-serif text-[clamp(3.4rem,7vw,6.5rem)] italic leading-none text-caramel/90">17h</span>
+              <h3 class="mt-3 font-serif text-[clamp(1.6rem,2.4vw,2.3rem)] leading-tight text-cream">Pizza da noite, dentro da Caverna.</h3>
+              <p class="mt-3 hidden max-w-sm text-sm leading-relaxed text-cream/65 sm:block">Um salão em arcos de tijolos, clima intimista e pizzas de massa artesanal com vinhos para harmonizar. Até as 22h.</p>
+              <img src="/media/noite-pizza-rucula.webp" alt="Pizza com rúcula e tomate seco" loading="lazy" class="panel-inset mt-6 hidden h-40 w-32 rounded-2xl object-cover shadow-2xl ring-1 ring-caramel/20 md:block" />
+            </div>
+          </article>
+        </div>
+
+        <!-- Day timeline -->
+        <div class="pointer-events-none absolute inset-x-6 bottom-6 sm:inset-x-10 md:bottom-8" aria-hidden="true">
+          <div class="relative h-px bg-cream/15"><div class="absolute inset-y-0 left-0 w-full origin-left scale-x-0 bg-caramel" id="day-progress"></div></div>
+          <div class="mt-3 flex justify-between text-[0.6rem] font-semibold uppercase tracking-[0.25em] text-cream/45"><span>Manhã</span><span>Almoço</span><span>Tarde</span><span>Noite</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NOSSA CASA ============ -->
+    <section id="casa" class="relative z-20 -mt-10 rounded-t-[40px] bg-cream pb-28 pt-24 text-espresso md:-mt-16 md:rounded-t-[64px] md:pb-40 md:pt-36" aria-labelledby="casa-title">
+      <div class="mx-auto max-w-[1400px] px-6 sm:px-10">
+        <div class="grid gap-10 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <p data-reveal class="mb-5 flex items-center gap-3 text-[0.7rem] font-semibold uppercase tracking-[0.32em] text-[#8a5a33]"><span class="h-px w-10 bg-[#8a5a33]/60"></span> Nossa Casa · Vila Ema</p>
+            <h2 id="casa-title" class="font-serif text-[clamp(2.6rem,6vw,5.4rem)] font-medium leading-[0.95]" data-split>Tijolos centenários, onde o tempo <em class="italic text-[#9b6a3f]">passa mais devagar.</em></h2>
+          </div>
+          <div class="flex flex-col justify-end lg:col-span-5 lg:pb-3">
+            <p data-reveal class="text-lg leading-relaxed text-espresso/75">Da arquitetura com paredes centenárias de tijolos aparentes ao salão amplo e aconchegante, cada ambiente foi pensado para você desacelerar, saborear e criar boas lembranças.</p>
+            <p data-reveal class="mt-4 text-base leading-relaxed text-espresso/60">É como voltar à casa da avó: o aroma do café recém-passado se mistura ao cheiro do pão saindo do forno, e sempre há um cantinho esperando por você.</p>
+          </div>
+        </div>
+
+        <!-- Cinematic reveal -->
+        <div class="mt-16 grid gap-6 md:mt-24 lg:grid-cols-12 lg:gap-8">
+          <figure class="casa-reveal relative overflow-hidden rounded-[32px] bg-mocha lg:col-span-8 lg:row-span-2" id="casa-hero">
+            <div class="aspect-[4/5] sm:aspect-[16/11] lg:aspect-auto lg:h-full lg:min-h-[640px]">
+              <img src="/media/casa-arcos.webp" alt="Salão da Caverna com arcos de tijolos centenários e mesas de madeira" class="parallax-img absolute inset-x-0 -top-[10%] h-[120%] w-full object-cover" data-speed="0.12" loading="lazy" />
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso/80 via-espresso/10 to-transparent"></div>
+            <figcaption class="absolute inset-x-0 bottom-0 p-7 text-cream md:p-10">
+              <span class="text-[0.65rem] font-semibold uppercase tracking-[0.3em] text-caramel">A Caverna</span>
+              <p class="mt-2 max-w-md font-serif text-[clamp(1.7rem,3vw,2.6rem)] leading-[1.05]">Um salão em arcos de tijolos — o lugar mais disputado para a pizza da noite.</p>
+            </figcaption>
+          </figure>
+          <figure class="relative overflow-hidden rounded-[28px] lg:col-span-4" data-reveal>
+            <div class="aspect-[4/3] lg:aspect-[5/4]"><img src="/media/casa-salao.webp" alt="Salão principal com parede de tijolos, arco e mesas" class="parallax-img absolute inset-x-0 -top-[8%] h-[116%] w-full object-cover" data-speed="0.08" loading="lazy" /></div>
+            <figcaption class="absolute bottom-4 left-4 rounded-full bg-cream/90 px-3.5 py-1.5 text-xs font-semibold text-espresso backdrop-blur">Salão principal</figcaption>
+          </figure>
+          <figure class="relative overflow-hidden rounded-[28px] lg:col-span-4" data-reveal>
+            <div class="aspect-[4/3] lg:aspect-[5/4]"><img src="/media/casa-balcao.webp" alt="Balcão de pães e doces com atendentes e clientes" class="parallax-img absolute inset-x-0 -top-[8%] h-[116%] w-full object-cover" data-speed="0.08" loading="lazy" /></div>
+            <figcaption class="absolute bottom-4 left-4 rounded-full bg-cream/90 px-3.5 py-1.5 text-xs font-semibold text-espresso backdrop-blur">Acabou de sair do forno</figcaption>
+          </figure>
+        </div>
+
+        <!-- Gallery strip -->
+        <div class="mt-6 grid grid-cols-2 gap-4 md:grid-cols-4 lg:mt-8 lg:gap-8" id="casa-gallery">
+          <figure class="relative overflow-hidden rounded-[24px] md:translate-y-10" data-reveal><div class="aspect-[3/4]"><img src="/media/casa-varanda.webp" alt="Fachada com varanda iluminada e plantas" class="parallax-img absolute inset-x-0 -top-[10%] h-[120%] w-full object-cover" data-speed="0.1" loading="lazy" /></div></figure>
+          <figure class="relative overflow-hidden rounded-[24px]" data-reveal><div class="aspect-[3/4]"><img src="/media/casa-letreiro.webp" alt="Letreiro da padaria na fachada de tijolos e janelas azuis" class="parallax-img absolute inset-x-0 -top-[10%] h-[120%] w-full object-cover" data-speed="0.14" loading="lazy" /></div></figure>
+          <figure class="relative overflow-hidden rounded-[24px] md:translate-y-16" data-reveal><div class="aspect-[3/4]"><img src="/media/casa-caverna-mesas.webp" alt="Mesas de madeira dentro da Caverna de tijolos" class="parallax-img absolute inset-x-0 -top-[10%] h-[120%] w-full object-cover" data-speed="0.1" loading="lazy" /></div></figure>
+          <figure class="relative overflow-hidden rounded-[24px] md:translate-y-4" data-reveal><div class="aspect-[3/4]"><img src="/media/casa-rua.webp" alt="A esquina da Ema Bakery na Vila Ema sob uma grande árvore" class="parallax-img absolute inset-x-0 -top-[10%] h-[120%] w-full object-cover" data-speed="0.16" loading="lazy" /></div></figure>
+        </div>
+
+        <!-- House facts -->
+        <ul class="mt-24 grid gap-px overflow-hidden rounded-[28px] bg-espresso/10 sm:grid-cols-2 lg:mt-36 lg:grid-cols-4" id="casa-facts">
+          <li data-reveal class="bg-cream p-7"><svg class="h-7 w-7 text-sage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg><h3 class="mt-5 font-serif text-2xl">Estacionamento próprio</h3><p class="mt-1.5 text-sm text-espresso/60">Para o almoço, o café ou a pizza, sem dar voltas no quarteirão.</p></li>
+          <li data-reveal class="bg-cream p-7"><svg class="h-7 w-7 text-sage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 21V11a9 9 0 0 1 18 0v10M7 21v-9a5 5 0 0 1 10 0v9"/></svg><h3 class="mt-5 font-serif text-2xl">Salão amplo + Caverna</h3><p class="mt-1.5 text-sm text-espresso/60">Ambientes para a família inteira, para os amigos ou um jantar a dois.</p></li>
+          <li data-reveal class="bg-cream p-7"><svg class="h-7 w-7 text-sage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="6" cy="10" r="2"/><circle cx="10" cy="5.5" r="2"/><circle cx="14" cy="5.5" r="2"/><circle cx="18" cy="10" r="2"/><path d="M12 11c-3 0-6 4.5-6 7 0 1.7 1.3 2.5 3 2.5 1.2 0 2-.6 3-.6s1.8.6 3 .6c1.7 0 3-.8 3-2.5 0-2.5-3-7-6-7Z"/></svg><h3 class="mt-5 font-serif text-2xl">Amigos de quatro patas</h3><p class="mt-1.5 text-sm text-espresso/60">Uma casa onde todo mundo se sente à vontade — inclusive o Benício.</p></li>
+          <li data-reveal class="bg-cream p-7"><svg class="h-7 w-7 text-sage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><h3 class="mt-5 font-serif text-2xl">Rua Heitor Villa-Lobos, 1105</h3><p class="mt-1.5 text-sm text-espresso/60">Vila Ema, São José dos Campos – SP.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ AVALIAÇÕES / MEMÓRIAS ============ -->
+    <section id="avaliacoes" class="relative z-30 -mt-10 overflow-hidden rounded-t-[40px] bg-espresso pb-28 pt-24 md:-mt-16 md:rounded-t-[64px] md:pb-36 md:pt-36" aria-labelledby="avaliacoes-title">
+      <div class="pointer-events-none absolute -right-[20vw] top-[10%] h-[60vw] w-[60vw] rounded-full bg-[radial-gradient(closest-side,rgba(212,163,115,.14),transparent)]" aria-hidden="true"></div>
+      <div class="relative mx-auto max-w-[1400px] px-6 sm:px-10">
+        <div class="grid gap-14 lg:grid-cols-12 lg:gap-10">
+          <div class="lg:col-span-5 lg:pt-10">
+            <p data-reveal class="mb-5 flex items-center gap-3 text-[0.7rem] font-semibold uppercase tracking-[0.32em] text-caramel"><span class="h-px w-10 bg-caramel/70"></span> Avaliações · Memórias da Vila Ema</p>
+            <h2 id="avaliacoes-title" class="font-serif text-[clamp(2.6rem,5.4vw,4.8rem)] font-medium leading-[0.95] text-cream" data-split>Histórias que fazem parte <em class="italic text-caramel">da nossa história.</em></h2>
+            <p data-reveal class="mt-7 max-w-md text-base leading-relaxed text-cream/65">Quem frequenta a Ema conta melhor do que a gente. Aperte o play e ouça a Bianca e o Chacrinha — que nunca vem sozinho, sempre acompanhado do Benício.</p>
+
+            <div data-reveal class="mt-10 grid max-w-md grid-cols-2 gap-px overflow-hidden rounded-2xl bg-cream/10">
+              <div class="bg-espresso p-5"><p class="font-serif text-4xl text-cream" data-count="42.7" data-decimals="1" data-suffix=" mil">42,7 mil</p><p class="mt-1 text-xs uppercase tracking-[0.18em] text-cream/50">seguidores no Instagram</p></div>
+              <div class="bg-espresso p-5"><p class="font-serif text-4xl text-cream" data-count="1322" data-decimals="0" data-suffix="">1.322</p><p class="mt-1 text-xs uppercase tracking-[0.18em] text-cream/50">momentos publicados</p></div>
+            </div>
+
+            <div data-reveal class="mt-8 flex flex-wrap gap-3">
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Padaria+Ema+Bakery+Vila+Ema+S%C3%A3o+Jos%C3%A9+dos+Campos" target="_blank" rel="noopener" class="btn btn-ghost">
+                <span class="btn-shine" aria-hidden="true"></span>
+                <svg class="h-4 w-4 text-caramel" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 2.9 6.6 7.1.6-5.4 4.7 1.6 7.1L12 17.3 5.8 21l1.6-7.1L2 9.2l7.1-.6z"/></svg>
+                Ver e deixar avaliação no Google
+              </a>
+              <a href="https://www.instagram.com/ema.bakery/" target="_blank" rel="noopener" class="btn btn-ghost">
+                <span class="btn-shine" aria-hidden="true"></span>
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+                @ema.bakery
+              </a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 sm:gap-6 lg:col-span-7">
+            <figure class="story-card group relative overflow-hidden rounded-[28px] bg-mocha" data-reveal>
+              <div class="relative aspect-[9/16]">
+                <video class="story-video absolute inset-0 h-full w-full object-cover" src="/media/depoimento-bianca.mp4" poster="/media/depoimento-bianca-poster.webp" playsinline preload="none" aria-label="Depoimento em vídeo da cliente Bianca Martins"></video>
+                <div class="story-shade pointer-events-none absolute inset-0 bg-gradient-to-t from-espresso/85 via-transparent to-espresso/20 transition-opacity duration-500"></div>
+                <button type="button" class="story-play absolute left-1/2 top-1/2 grid h-16 w-16 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-cream/90 text-espresso transition-transform duration-500 hover:scale-110 play-ring" aria-label="Reproduzir depoimento da Bianca">
+                  <svg class="ml-1 h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+                </button>
+                <figcaption class="story-caption pointer-events-none absolute inset-x-0 bottom-0 p-4 transition-opacity duration-500 sm:p-6">
+                  <p class="font-serif text-xl leading-tight text-cream sm:text-2xl">Bianca Martins</p>
+                  <p class="mt-1 text-xs text-cream/60">Cliente da casa · depoimento</p>
+                </figcaption>
+              </div>
+            </figure>
+            <figure class="story-card group relative mt-14 overflow-hidden rounded-[28px] bg-mocha sm:mt-24" data-reveal>
+              <div class="relative aspect-[9/16]">
+                <video class="story-video absolute inset-0 h-full w-full object-cover" src="/media/memorias-chacrinha-benicio.mp4" poster="/media/memorias-chacrinha-benicio-poster.webp" playsinline preload="none" aria-label="Vídeo Memórias da Vila Ema com o cliente Chacrinha e o cachorro Benício"></video>
+                <div class="story-shade pointer-events-none absolute inset-0 bg-gradient-to-t from-espresso/85 via-transparent to-espresso/20 transition-opacity duration-500"></div>
+                <button type="button" class="story-play absolute left-1/2 top-1/2 grid h-16 w-16 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-cream/90 text-espresso transition-transform duration-500 hover:scale-110 play-ring" aria-label="Reproduzir Memórias da Vila Ema com Chacrinha e Benício">
+                  <svg class="ml-1 h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+                </button>
+                <figcaption class="story-caption pointer-events-none absolute inset-x-0 bottom-0 p-4 transition-opacity duration-500 sm:p-6">
+                  <p class="font-serif text-xl leading-tight text-cream sm:text-2xl">Chacrinha &amp; Benício</p>
+                  <p class="mt-1 text-xs text-cream/60">Memórias da Vila Ema</p>
+                </figcaption>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BANNER FINAL ============ -->
+    <section id="visite" class="relative z-30 overflow-hidden bg-espresso" aria-labelledby="visite-title">
+      <div class="relative mx-3 overflow-hidden rounded-[32px] sm:mx-5 md:rounded-[48px]" id="final-frame">
+        <video class="absolute inset-0 h-full w-full object-cover object-[60%_50%]" id="final-video" data-loop data-src="/ema-scroll.mp4" poster="/media/hero-poster.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="hero-shade-left absolute inset-0"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/30 to-espresso/40"></div>
+        <div class="hero-light absolute -left-[20%] top-[-30%] h-[80vmax] w-[80vmax] rounded-full" id="final-light" aria-hidden="true"></div>
+
+        <div class="relative px-6 pb-12 pt-28 sm:px-12 md:pb-16 md:pt-40 lg:px-16">
+          <p data-reveal class="mb-6 flex items-center gap-3 text-[0.7rem] font-semibold uppercase tracking-[0.32em] text-caramel"><span class="h-px w-10 bg-caramel/70"></span> Visite a casa</p>
+          <h2 id="visite-title" class="max-w-4xl font-serif text-[clamp(2.8rem,7vw,6.4rem)] font-medium leading-[0.92] text-cream" data-split>Tem sempre um cantinho <em class="italic text-caramel">esperando por você.</em></h2>
+          <p data-reveal class="mt-6 max-w-lg text-lg leading-relaxed text-cream/75">Venha à Vila Ema para o café, o almoço ou a pizza da noite — ou peça direto pelo WhatsApp.</p>
+
+          <div data-reveal class="mt-10 flex flex-wrap gap-3">
+            <a href="https://wa.me/5512996182075?text=Ol%C3%A1%2C%20Ema%20Bakery!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener" class="btn btn-sage !px-7 !py-4 text-base">
+              <span class="btn-shine" aria-hidden="true"></span>
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.38 9.38 0 0 1-1.44-5c0-5.2 4.23-9.43 9.44-9.43a9.4 9.4 0 0 1 9.43 9.44c0 5.2-4.24 9.42-9.44 9.42m8.03-17.45A11.27 11.27 0 0 0 12.05.72C5.79.72.7 5.8.7 12.06c0 2 .52 3.95 1.52 5.67L.6 23.62l6.03-1.58a11.3 11.3 0 0 0 5.42 1.38h.01c6.25 0 11.34-5.09 11.34-11.35 0-3.03-1.18-5.88-3.32-8.02"/></svg>
+              Pedir no WhatsApp · +55 12 99618-2075
+            </a>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Padaria+Ema+Bakery%2C+Rua+Heitor+Villa-Lobos%2C+1105+-+Vila+Ema%2C+S%C3%A3o+Jos%C3%A9+dos+Campos+-+SP" target="_blank" rel="noopener" class="btn btn-ghost !px-7 !py-4 text-base">
+              <span class="btn-shine" aria-hidden="true"></span>
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Como chegar
+            </a>
+          </div>
+
+          <dl data-reveal class="mt-16 grid gap-px overflow-hidden rounded-[24px] border border-cream/10 bg-cream/10 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="bg-espresso/70 p-6 backdrop-blur"><dt class="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-caramel">Endereço</dt><dd class="mt-2 text-sm leading-relaxed text-cream/85">Rua Heitor Villa-Lobos, 1105<br />Vila Ema · São José dos Campos – SP</dd></div>
+            <div class="bg-espresso/70 p-6 backdrop-blur"><dt class="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-caramel">Almoço</dt><dd class="mt-2 text-sm leading-relaxed text-cream/85">Todos os dias<br />das 11h30 às 14h30</dd></div>
+            <div class="bg-espresso/70 p-6 backdrop-blur"><dt class="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-caramel">Pizzaria</dt><dd class="mt-2 text-sm leading-relaxed text-cream/85">Das 17h às 22h<br />no salão e na Caverna</dd></div>
+            <div class="bg-espresso/70 p-6 backdrop-blur"><dt class="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-caramel">Café Colonial</dt><dd class="mt-2 text-sm leading-relaxed text-cream/85">Sábados, domingos e feriados<br />+80 variedades, por quilo</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative z-30 bg-espresso px-6 pb-10 pt-20 sm:px-10">
+    <div class="mx-auto max-w-[1400px]">
+      <div class="flex flex-col justify-between gap-12 border-b border-cream/10 pb-14 md:flex-row md:items-end">
+        <div>
+          <div class="flex items-center gap-4">
+            <img src="/media/logo-ema.webp" alt="Logo da Padaria Ema Bakery" width="64" height="64" class="h-16 w-16 rounded-full ring-1 ring-caramel/30" loading="lazy" />
+            <div>
+              <p class="font-serif text-3xl text-cream">Padaria Ema Bakery <span class="text-lg text-caramel">| SJC</span></p>
+              <p class="mt-1 text-sm text-cream/55">Padaria · Confeitaria · Pizzaria</p>
+            </div>
+          </div>
+          <p class="mt-6 max-w-sm text-sm leading-relaxed text-cream/55">Padaria em casa de tijolos centenária na Vila Ema. Onde as ruas de São José viram sabor, do Café Colonial à pizza da noite.</p>
+        </div>
+        <nav aria-label="Rodapé" class="grid grid-cols-2 gap-x-14 gap-y-3 text-sm">
+          <a href="#inicio" class="text-cream/70 hover:text-caramel">Início</a>
+          <a href="https://wa.me/5512996182075" target="_blank" rel="noopener" class="text-cream/70 hover:text-caramel">WhatsApp</a>
+          <a href="#cardapio" class="text-cream/70 hover:text-caramel">Cardápio</a>
+          <a href="https://www.instagram.com/ema.bakery/" target="_blank" rel="noopener" class="text-cream/70 hover:text-caramel">Instagram</a>
+          <a href="#casa" class="text-cream/70 hover:text-caramel">Nossa Casa</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Padaria+Ema+Bakery%2C+Rua+Heitor+Villa-Lobos%2C+1105+-+Vila+Ema%2C+S%C3%A3o+Jos%C3%A9+dos+Campos+-+SP" target="_blank" rel="noopener" class="text-cream/70 hover:text-caramel">Como chegar</a>
+          <a href="#avaliacoes" class="text-cream/70 hover:text-caramel">Avaliações</a>
+        </nav>
+      </div>
+      <div class="flex flex-col justify-between gap-3 pt-8 text-xs text-cream/40 sm:flex-row">
+        <p>© <span id="year">2026</span> Padaria Ema Bakery · Vila Ema, São José dos Campos – SP</p>
+        <p>+55 12 99618-2075 · Fotos e vídeos: @ema.bakery</p>
+      </div>
+    </div>
+    <p class="pointer-events-none mt-10 select-none text-center font-serif text-[18vw] italic leading-none text-cream/[0.04]" aria-hidden="true">ema bakery</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+PADARIA EMA BAKERY — SITE PRONTO PARA A VERCEL
+================================================
+
+Esta pasta é o site completo, já compilado: HTML, CSS (Tailwind), todas as
+animações GSAP + ScrollTrigger + Lenis (assets/app.js), o vídeo do banner
+(ema-scroll.mp4) e todas as fotos e vídeos reais (media/).
+Não precisa de build: é um site estático.
+
+COMO PUBLICAR NA VERCEL
+-----------------------
+Opção 1 — Vercel CLI (mais rápida)
+  1. Descompacte o .zip.
+  2. No terminal, entre na pasta "ema-bakery-site".
+  3. Rode:  npx vercel        (prévia)
+     ou:    npx vercel --prod (produção)
+  4. Quando perguntar, aceite as opções padrão
+     (Framework: Other, sem comando de build, diretório de saída: ./).
+
+Opção 2 — GitHub
+  1. Crie um repositório e envie o conteúdo da pasta "ema-bakery-site".
+  2. Na Vercel: Add New > Project > importe o repositório.
+  3. Framework Preset: Other. Deixe Build Command vazio e
+     Output Directory como "." (raiz). Clique em Deploy.
+
+DEPOIS DE PUBLICAR (opcional, recomendado)
+------------------------------------------
+Para a prévia de links no WhatsApp/Instagram/Facebook ficar perfeita,
+abra index.html e troque os caminhos "/media/hero-poster.webp" (og:image)
+e "/media/casa-arcos.webp" (dados estruturados) pelo endereço completo do
+seu domínio, por exemplo:
+  https://seu-dominio.vercel.app/media/hero-poster.webp
+
+Pedidos: WhatsApp https://wa.me/5512996182075
